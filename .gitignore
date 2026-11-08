@@ -1,0 +1,32 @@
+# Build directories
+build/
+iso/
+isodir/
+
+# Compiled binaries, objects, dependencies, and disk images
+*.o
+*.d
+*.elf
+*.bin
+*.iso
+*.img
+*.map
+*.sym
+
+# Local backup directory
+important-temp-files-backup/
+
+# Temporary and editor files
+*.bak
+*.tmp
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.code-workspace
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+desktop.ini
